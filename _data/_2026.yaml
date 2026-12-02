@@ -218,5 +218,18 @@ lectures:
       link: homeworks/HW13.agda
     - text: 请注意本次作业提交时，邮件标题应为：计算概论作业-2600012345-张三-13
     due: 2026/12/02 11:59AM
+- teacher: 胡振江
+  date: 2026/12/02
+  slides:
+  - title: "Chapter 22. Bird Meertens Formalism (BMF)"
+    link: Ch22.pdf
+  assignment:
+    descriptions:
+    - text: 【17】完成第 22 章的习题 BMF 1-1。
+    - text: 可以以**任意**格式提交，如 Markdown、LaTeX 生成 PDF、手写拍照等。
+    - text: 但仍然**必须提交为邮件附件**，命名任意。
+    - text: 只需要像数学课那样的证明，无需提交 Agda（当然也可以，那样必须可编译）。
+    - text: 请注意本次作业提交时，邮件标题应为：计算概论作业-2600012345-张三-14
+    due: 2026/12/09 11:59AM
 
 updates: []
