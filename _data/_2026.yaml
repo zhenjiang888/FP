@@ -169,7 +169,7 @@ lectures:
     link: haskell/appendix_01_category_theory_20261030.md
   assignment:
     descriptions:
-    - text: 【13】完成第14、15章课程讲义上的习题。
+    - text: 【13】完成第14、15章课程讲义上的习题
       linktitle: HW10.hs
       link: homeworks/HW10.hs
     - text: 请注意本次作业提交时，邮件标题应为“计算概论作业-2600012345-张三-10”
@@ -183,9 +183,11 @@ lectures:
     link: ch17_agda_basics.pdf
   assignment:
     descriptions:
-    - text: 【14】完成第16章课程讲义上的习题。
+    - text: 【14】完成第16章课程讲义上的习题
+      linktitle: HW11.hs
       link: homeworks/HW11.hs
-    - text: 【14】完成第17章课程讲义上的习题。
+    - text: 【14】完成第17章课程讲义上的习题
+      linktitle: HW11.agda
       link: homeworks/HW11.agda
     - text: 本次作业的两个文件都需要作为邮件的附件提交。请注意本次作业提交时，邮件标题应为： 计算概论作业-2600012345-张三-11
     appendix:
@@ -202,6 +204,7 @@ lectures:
   assignment:
     descriptions:
     - text: 【15】完成第18、19章课程讲义上的习题。
+      linktitle: HW12.hs
       link: homeworks/HW12.agda
     - text: 请注意本次作业提交时，邮件标题应为：计算概论作业-2600012345-张三-12
     due: 2026/11/25 11:59AM
@@ -215,6 +218,7 @@ lectures:
   assignment:
     descriptions:
     - text: 【16】完成第20,21章课程讲义上的习题。
+      linktitle: HW13.hs
       link: homeworks/HW13.agda
     - text: 请注意本次作业提交时，邮件标题应为：计算概论作业-2600012345-张三-13
     due: 2026/12/02 11:59AM
@@ -225,11 +229,31 @@ lectures:
     link: Ch22.pdf
   assignment:
     descriptions:
-    - text: 【17】完成第 22 章的习题 BMF 1-1。
+    - text: 【17】完成第22章的习题 BMF 1-1。
     - text: '可以以<strong>任意</strong>格式提交，如 Markdown、LaTeX 生成 PDF、手写拍照等。'
     - text: '但仍然<strong>必须提交为邮件附件</strong>，命名任意。'
     - text: 只需要像数学课那样的证明，无需提交 Agda（当然也可以，那样必须可编译）。
     - text: 请注意本次作业提交时，邮件标题应为：计算概论作业-2600012345-张三-14
     due: 2026/12/09 11:59AM
+- teacher: 胡振江
+  date: 2026/12/19
+  slides:
+  - title: "第23章：序列理论概述 (in Agda)"
+    link: Ch23_BMF_agda.pdf
+  assignment:
+    descriptions:
+    - text: 【18】本次课作业按截止日期<strong>分为两次作业</strong>。
+    - text: 第22章的 BMF 1-2 不用提交，HW16 中会涉及。
+    - text: 【18】完成第22章的 BMF 1-3（可以以任意格式提交）以及第23章的前 3 道习题（见模板），一并提交为作业 15：
+      linktitle: HW15.hs
+      link: homeworks/HW15.agda
+    - text: 请注意本次作业提交时，邮件标题应为：计算概论作业-2600012345-张三-15
+    - text: 作业 15 正常于下周三截止。
+    - text: 【18】完成第23章的第 4 道习题（MSS），提交为作业 16：
+      linktitle: HW16.hs
+      link: homeworks/HW16.agda
+    - text: 请注意本次作业提交时，邮件标题应为：计算概论作业-2600012345-张三-16
+    - text: 作业 16 提交时间延长一周，下下周三截止。
+    due: 2026/12/16 及 2026/12/23 11:59AM
 
 updates: []
