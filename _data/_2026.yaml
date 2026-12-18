@@ -262,7 +262,8 @@ lectures:
     link: Ch24.pdf
   assignment:
     descriptions:
-    - text: 【19】完成第24章课程讲义上的习题 BMF 2-1 和 BMF 2-2。BMF 2-1：
+    - text: 【19】完成第24章课程讲义上的习题 BMF 2-1 和 BMF 2-2。
+    - text: 【19】BMF 2-1（可以使用下述模板，亦允许以任意格式提交非 Agda 证明）：
       linktitle: HW17.agda
       link: homeworks/HW17.agda
     - text: 【19】BMF 2-2：
